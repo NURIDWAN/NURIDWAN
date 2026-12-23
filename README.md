@@ -1,28 +1,62 @@
-![M. Raka Nuridwan — Full-Stack Web Developer](./assets/banner.svg)
+![M Raka Nuridwan — Full-Stack Web Developer](./assets/banner.svg)
 
-**Full-Stack Web Developer · Bandung, Indonesia**
+<p align="center">
+  <a href="#featured-projects"><b>Portfolio ↗</b></a>　·　
+  <a href="https://www.linkedin.com/in/m-raka-nuridwan/">LinkedIn</a>　·　
+  <a href="mailto:nuridwan1303@gmail.com">Email</a>
+</p>
 
-I build web applications and REST APIs for businesses. My work ranges from online stores to HR tools that turn payroll rules into calculations teams can check.
+## About me
 
-[Andixi Laptop](https://andixilaptop.com) · [Public repositories](https://github.com/NURIDWAN?tab=repositories)
+I’m Raka, a full-stack developer working with **Laravel, React and Vue.js**. I build tools for the people who keep businesses and campuses running, from maintenance crews handling repairs to university staff publishing course information.
 
-## Selected work
+## Featured projects
 
-| Project | What it does |
-| :--- | :--- |
-| [Andixi Laptop](https://andixilaptop.com) | Helps shoppers explore laptops and read buying guides in one place. |
-| HRIS Payroll | Calculates Indonesian income tax (PPh 21) and BPJS contributions for employee payroll. |
-| Responin | Lets researchers earn credits by answering surveys and use them to recruit respondents for their own studies. |
-| [ManagementMahasiswa](https://github.com/NURIDWAN/ManagementMahasiswa) | Organizes student records in a TypeScript web application. |
+### Maintenance Helpdesk
 
-## Tools I use
+When equipment breaks at a food and beverage company’s branch, staff can file a ticket with a photo and a priority level. I built the workflow that takes that ticket through a work order, a repair and a completion report.
 
-![TypeScript, React, Next.js, Tailwind CSS, PHP, Laravel, MySQL, Docker, Linux and Git](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,php,laravel,mysql,docker,linux,git&theme=dark)
+`Laravel` `Vue.js` `MySQL` `Telegram Bot API`
 
-I use **React and Next.js** for interfaces, **Laravel and MySQL** for APIs and business logic, and **Docker on Linux** for deployment.
+<details>
+<summary><b>How the helpdesk works across branches</b></summary>
 
-## GitHub activity · Past year
+- Branch managers assign recurring checklists and record daily water, gas and electricity use.
+- Service and purchasing requests pass through multiple approval levels. An audit log records each decision.
+- Maintenance teams receive updates through Telegram, WhatsApp and browser notifications.
 
-<!-- counts -->[View my contributions](https://github.com/NURIDWAN#year-list-container)<!-- /counts -->
+</details>
 
-[![Contribution calendar](./assets/activity.svg)](https://github.com/NURIDWAN#year-list-container)
+### [IAIKU Campus CMS ↗](https://iaiku.ac.id)
+
+I built a dashboard where campus editors publish news, update degree programs and manage lecturer profiles. Administrators control publishing permissions and schedule banners.
+
+`Laravel 12` `React` `Inertia.js` `Tailwind CSS`
+
+### [IAIKU Language Center ↗](https://p2b.iaikhozin.ac.id)
+
+Visitors can explore courses, language tests and translation services, then register online. I built a block editor so staff can assemble program pages without changing the code.
+
+`Laravel` `Filament` `Blade` `MySQL` `Tailwind CSS`
+
+### [Alvaera Company Profile ↗](https://alvaera.web.id)
+
+I built a project gallery and service pages for Alvaera. The site generates nested menus from the page hierarchy, so editors can reorganize content and navigation together.
+
+`Laravel 12` `React 19` `Inertia.js` `Tailwind CSS` `Vite`
+
+## Tech stack
+
+![Laravel, MySQL, React, Vue.js, Tailwind CSS and Vite](https://skillicons.dev/icons?i=laravel,mysql,react,vue,tailwind,vite&theme=dark)
+
+I use **Inertia.js** to connect Laravel with React, **Filament** to build admin panels and **Blade** for server-rendered pages.
+
+## GitHub activity
+
+[![GitHub contribution streak](https://streak-stats.demolab.com/?user=NURIDWAN&theme=dark&hide_border=true&background=09171E&ring=65EDE2&fire=65EDE2&currStreakLabel=65EDE2)](https://github.com/NURIDWAN#year-list-container)
+
+[Contribution calendar](https://github.com/NURIDWAN#year-list-container) · [Public repositories](https://github.com/NURIDWAN?tab=repositories)
+
+---
+
+**Have a project in mind?** [nuridwan1303@gmail.com](mailto:nuridwan1303@gmail.com) · [LinkedIn](https://www.linkedin.com/in/m-raka-nuridwan/)
