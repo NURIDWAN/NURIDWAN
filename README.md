@@ -51,11 +51,15 @@ I built a project gallery and service pages for Alvaera. The site generates nest
 
 I use **Inertia.js** to connect Laravel with React, **Filament** to build admin panels and **Blade** for server-rendered pages.
 
-## GitHub activity
+## GitHub statistics
 
-[![GitHub statistics for the past 12 months](./assets/stats.svg)](https://github.com/NURIDWAN#year-list-container)
+[![NURIDWAN · GitHub statistics](./assets/stats.svg)](https://github.com/NURIDWAN#year-list-container)
 
-[![Contribution snake for NURIDWAN](./assets/activity.svg)](https://github.com/NURIDWAN#year-list-container)
+### Contribution snake
+
+[![Animated snake · NURIDWAN](./assets/activity.svg)](https://github.com/NURIDWAN#year-list-container)
+
+[Contribution calendar](https://github.com/NURIDWAN#year-list-container) · [Public repositories](https://github.com/NURIDWAN?tab=repositories)
 
 ---
 

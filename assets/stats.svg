@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="86" viewBox="0 0 960 86"><rect width="960" height="86" rx="16" fill="#09171e"/><text x="36" y="54" fill="#75ede4" font-size="28" font-family="sans-serif">View my contributions on GitHub ↗</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156">
+<title>December 2026 profile snapshot</title>
+<rect width="960" height="156" rx="18" fill="#09171e"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="480" y="31" fill="#92bbc4" font-size="16" letter-spacing="3">PROFILE SNAPSHOT  /  DEC 2026</text>
+<text x="160" y="91" font-size="46" font-weight="bold" fill="#65ede2">747</text>
+<text x="160" y="129" font-size="23" fill="#edf8fb">Yearly contributions</text>
+<text x="480" y="91" font-size="46" font-weight="bold" fill="#65ede2">40</text>
+<text x="480" y="129" font-size="23" fill="#edf8fb">Repositories</text>
+<text x="800" y="91" font-size="46" font-weight="bold" fill="#65ede2">5</text>
+<text x="800" y="129" font-size="23" fill="#edf8fb">Starred</text>
+</g></svg>
