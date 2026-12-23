@@ -1,7 +1,7 @@
 ![M Raka Nuridwan — Full-Stack Web Developer](./assets/banner.svg)
 
 <p align="center">
-  <a href="#featured-projects"><b>Portfolio ↗</b></a>　·　
+  <a href="./PORTFOLIO.md"><b>Portfolio ↗</b></a>　·　
   <a href="https://www.linkedin.com/in/m-raka-nuridwan/">LinkedIn</a>　·　
   <a href="mailto:nuridwan1303@gmail.com">Email</a>
 </p>
@@ -53,9 +53,9 @@ I use **Inertia.js** to connect Laravel with React, **Filament** to build admin 
 
 ## GitHub activity
 
-[![GitHub contribution streak](https://streak-stats.demolab.com/?user=NURIDWAN&theme=dark&hide_border=true&background=09171E&ring=65EDE2&fire=65EDE2&currStreakLabel=65EDE2)](https://github.com/NURIDWAN#year-list-container)
+[![GitHub statistics for the past 12 months](./assets/stats.svg)](https://github.com/NURIDWAN#year-list-container)
 
-[Contribution calendar](https://github.com/NURIDWAN#year-list-container) · [Public repositories](https://github.com/NURIDWAN?tab=repositories)
+[![Contribution snake for NURIDWAN](./assets/activity.svg)](https://github.com/NURIDWAN#year-list-container)
 
 ---
 
